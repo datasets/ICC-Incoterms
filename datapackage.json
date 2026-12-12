@@ -1,6 +1,6 @@
 {
   "name": "icc-incoterms",
-  "title": "International Chamber of Commerce Incoterms",
+  "title": "Incoterms: Standard Terms for International Trade",
   "licenses": [
     {
       "name": "ODC-PDDL-1.0",
@@ -8,12 +8,12 @@
       "title": "Open Data Commons Public Domain Dedication and License v1.0"
     }
   ],
-  "description": "Current Incoterms used in international sale of goods as defined by international chamber of commerce ",
-  "version": "2010",
+  "description": "Eleven standard terms settle who pays to ship, insure and clear goods in an international sale, and where the risk passes from seller to buyer: from EXW, where the buyer handles almost everything, to DDP, where the seller delivers with duties paid. The list gives each Incoterms 2020 rule's three-letter code, name and a plain description, as defined by the International Chamber of Commerce.",
+  "version": "2020",
   "sources": [
     {
       "name": "International Chamber of Commerce",
-      "path": "http://www.iccwbo.org/products-and-services/trade-facilitation/incoterms-2010/",
+      "path": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
       "title": "International Chamber of Commerce"
     },
     {
